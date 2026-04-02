@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 140 20% 8%;
+    --foreground: 40 30% 92%;
+
+    --card: 140 15% 12%;
+    --card-foreground: 40 30% 92%;
+
+    --popover: 140 15% 12%;
+    --popover-foreground: 40 30% 92%;
+
+    --primary: 40 30% 92%;
+    --primary-foreground: 140 20% 8%;
+
+    --secondary: 140 10% 18%;
+    --secondary-foreground: 40 30% 85%;
+
+    --muted: 140 10% 16%;
+    --muted-foreground: 40 10% 55%;
+
+    --accent: 36 40% 56%;
+    --accent-foreground: 140 20% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 140 10% 20%;
+    --input: 140 10% 20%;
+    --ring: 40 30% 92%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 140 15% 10%;
+    --sidebar-foreground: 40 30% 92%;
+    --sidebar-primary: 40 30% 92%;
+    --sidebar-primary-foreground: 140 20% 8%;
+    --sidebar-accent: 140 10% 16%;
+    --sidebar-accent-foreground: 40 30% 92%;
+    --sidebar-border: 140 10% 20%;
+    --sidebar-ring: 40 30% 92%;
+
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
